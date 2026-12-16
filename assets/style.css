@@ -169,3 +169,18 @@ footer .copy{margin-top:10px;font-size:12px;color:#8f8a80}
  .hero img{height:460px}
  .hero h1{font-size:40px}
 }
+
+/* BBB Accredited Business seal, footer placement. Official BBB black horizontal seal (class ruhzbam; BBB renders it 150x69 px).
+   Wrapper scales it to about 78.3x37 px (link clipped at 146 of 150 px to hide a sliver of the hover half revealed by the ivory backing), matching the height of the footer CERCONE logo (178x37 px). The link is enlarged with transparent padding
+   before scaling, so the tap target stays >= 44 px tall. Ivory backing (#f3ede2) behind the image makes BBB's black "Rating: A-" line readable on the dark footer. BBB's markup is not changed. */
+footer .bbb-seal-wrap{position:relative;width:78.29px;height:50.94px;margin-top:12px}
+footer .bbb-seal-wrap a#bbblink.ruhzbam{width:146px!important;height:95px!important;padding:13px 0!important;box-sizing:border-box;position:absolute!important;left:0;top:0;transform:scale(.536232);transform-origin:left top}
+footer .bbb-seal-wrap a#bbblink.ruhzbam img{top:13px!important;background:#f3ede2}
+footer .bbb-seal-wrap a#bbblink.ruhzbam:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* BBB Accredited Business seal, Contact / Book a Call section. Static copy of the official black seal image (left half of BBB's 300x68 sprite), no script and no id.
+   Shown at 134x63.6 px, about 1.7x the footer seal. Clipped about 4 px early on the right to hide a sliver of the hover half revealed by the ivory backing. The link is padded so the tap target is >= 44 px. */
+.close .bbb-seal-contact{display:block;position:relative;width:134px;height:63.57px;margin-top:6px;padding:6px 0;box-sizing:content-box;overflow:hidden;line-height:0}
+.close .bbb-seal-contact img{position:absolute;left:0;top:6px;display:block;width:281.5px;height:63.57px;max-width:none;border:0;background:#f3ede2}
+.close .bbb-seal-contact:hover img,.close .bbb-seal-contact:focus-visible img{left:-140.75px}
+.close .bbb-seal-contact:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
